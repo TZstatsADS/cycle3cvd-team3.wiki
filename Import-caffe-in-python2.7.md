@@ -1,11 +1,19 @@
 Welcome to the cycle3cvd-team3 wiki!
 
 Solutions to some errors when importing caffe:
+
 1. When using anaconda python2.7 to import caffe, sometimes the errors related to conflicts between the system python and anaconda python can be solved by
+
 a. export PATH=/path/to/anaconda/bin:$PATH
+
 b. export PYTHONPATH=/path/to/caffe/python:$PYTHONPATH
+
 c. cd path/to/caffe/python/caffe
+
    install_name_tool -change libpython2.7.dylib /path/to/anaconda/lib/libpython2.7.dylib _caffe.so
+
 2. When there are errors about lack of some lib, although we have installed it using "brew install", we have to install the lib using "conda install".
+
 3. Till now, there seems no practical way to import caffe to python3.
+
 --Chenlu
