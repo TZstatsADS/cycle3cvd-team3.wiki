@@ -1,1 +1,3 @@
-If some packages can't be installed by "conda install", try this link https://anaconda.org/menpo/packages
+If some packages can't be installed by "conda install", try these links
+https://anaconda.org/menpo/packages
+https://anaconda.org/bnoon/packages
