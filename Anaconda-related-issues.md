@@ -1,4 +1,4 @@
-In order to use the packages in conda, we change "brew install" and "pip install" to "conda install". If some packages can't be installed by "conda install", try these links 
+In order to install packages in conda, we change "brew install" and "pip install" to "conda install". If some packages can't be installed by "conda install", try these links 
 
 https://anaconda.org/menpo/packages
 
