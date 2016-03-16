@@ -6,6 +6,6 @@ https://anaconda.org/bnoon/packages
 
 https://anaconda.org/anaconda/packages
 
-or simply search the package name here:https://anaconda.org
+or simply search the package name here:https://anaconda.org and pay attention to the platform.
 
 --Chenlu
