@@ -1,0 +1,1 @@
+If some packages can't be installed by "conda install", try this link https://anaconda.org/menpo/packages
